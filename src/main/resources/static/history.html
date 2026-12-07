@@ -1,0 +1,83 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Transaction History - PD Bank</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header class="navbar">
+
+        <div class="logo">PD Bank</div>
+
+        <nav>
+            <a href="dashboard.html">Dashboard</a>
+            <a href="deposit.html">Deposit</a>
+            <a href="withdraw.html">Withdraw</a>
+            <a href="transfer.html">Transfer</a>
+        </nav>
+
+    </header>
+
+    <main class="dashboard-container">
+
+        <h2>PD Bank - Transaction History</h2>
+
+        <p class="subtitle">
+            View your account transactions.
+        </p>
+
+        <div class="content-card">
+
+            <label>Select Account</label>
+
+            <select id="accountNumber">
+                <option value="">Select Account</option>
+            </select>
+
+            <button class="btn primary-btn" onclick="loadHistory()">
+                View History
+            </button>
+
+            <div class="table-wrapper">
+
+                <table>
+
+                    <thead>
+                        <tr>
+                            <th>Reference</th>
+                            <th>Type</th>
+                            <th>Amount</th>
+                            <th>Description</th>
+                            <th>Status</th>
+                            <th>Date</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="historyTable">
+                        <tr>
+                            <td colspan="6">
+                                Select an account to view history.
+                            </td>
+                        </tr>
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </div>
+
+        <p id="message" class="message"></p>
+
+    </main>
+
+    <script src="js/history.js"></script>
+
+</body>
+</html>

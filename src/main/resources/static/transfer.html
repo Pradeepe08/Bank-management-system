@@ -1,0 +1,75 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Transfer - PD Bank</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header class="navbar">
+
+        <div class="logo">PD Bank</div>
+
+        <nav>
+            <a href="dashboard.html">Dashboard</a>
+            <a href="deposit.html">Deposit</a>
+            <a href="withdraw.html">Withdraw</a>
+            <a href="history.html">History</a>
+        </nav>
+
+    </header>
+
+    <main class="form-container">
+
+        <h2>Transfer Money</h2>
+
+        <p class="subtitle">
+            Transfer money between PD Bank accounts.
+        </p>
+
+        <form id="transferForm">
+
+            <label>From Account</label>
+
+            <select id="fromAccountNumber" required>
+                <option value="">Select Your Account</option>
+            </select>
+
+            <label>Receiver Account Number</label>
+
+            <input
+                type="text"
+                id="toAccountNumber"
+                placeholder="Enter receiver account number"
+                required
+            >
+
+            <label>Transfer Amount (₹)</label>
+
+            <input
+                type="number"
+                id="amount"
+                min="0.01"
+                step="0.01"
+                required
+            >
+
+            <button type="submit" class="btn primary-btn full-btn">
+                Transfer Money
+            </button>
+
+        </form>
+
+        <p id="message" class="message"></p>
+
+    </main>
+
+    <script src="js/banking.js"></script>
+
+</body>
+</html>

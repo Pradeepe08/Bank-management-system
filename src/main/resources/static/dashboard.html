@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - PD Bank</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header class="navbar">
+        <div class="logo">PD Bank</div>
+
+        <nav>
+            <a href="dashboard.html">Dashboard</a>
+            <a href="deposit.html">Deposit</a>
+            <a href="withdraw.html">Withdraw</a>
+            <a href="transfer.html">Transfer</a>
+            <a href="history.html">History</a>
+            <button class="nav-btn" onclick="logout()">Logout</button>
+        </nav>
+    </header>
+
+    <main class="dashboard-container">
+
+        <h2 id="welcomeMessage">Welcome!</h2>
+        <p class="subtitle">Your PD Bank banking overview</p>
+
+        <section class="stats-grid">
+
+            <div class="stat-card">
+                <p>Total Accounts</p>
+                <h2 id="totalAccounts">0</h2>
+            </div>
+
+            <div class="stat-card">
+                <p>Total Balance</p>
+                <h2 id="totalBalance">₹0.00</h2>
+            </div>
+
+            <div class="stat-card">
+                <p>Total Transactions</p>
+                <h2 id="totalTransactions">0</h2>
+            </div>
+
+        </section>
+
+        <section class="content-card">
+
+            <h3>My PD Bank Accounts</h3>
+
+            <div class="form-row">
+
+                <select id="accountType">
+                    <option value="SAVINGS">Savings Account</option>
+                    <option value="CURRENT">Current Account</option>
+                </select>
+
+                <button class="btn primary-btn" onclick="createAccount()">
+                    Create Account
+                </button>
+
+            </div>
+
+            <div class="table-wrapper">
+
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Account Number</th>
+                            <th>Account Type</th>
+                            <th>Balance</th>
+                            <th>Status</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="accountTable">
+                        <tr>
+                            <td colspan="5">Loading accounts...</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+            </div>
+
+            <p class="subtitle">
+                Note: You can close an active account only when its balance is zero.
+            </p>
+
+        </section>
+
+        <p id="dashboardMessage" class="message"></p>
+
+    </main>
+
+    <script src="js/dashboard.js"></script>
+
+</body>
+</html>
